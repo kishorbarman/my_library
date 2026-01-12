@@ -1,0 +1,85 @@
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.iml
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+firebase-debug.log*
+
+# Node.js / JavaScript / TypeScript
+node_modules/
+jspm_packages/
+.npm
+.eslintcache
+.stylelintcache
+
+# Android
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/.cxx/
+android/.externalNativeBuild/
+# Android Studio
+android/.idea/workspace.xml
+android/.idea/tasks.xml
+android/.idea/gradle.xml
+android/.idea/assetWizardSettings.xml
+android/.idea/dictionaries
+android/.idea/libraries
+android/.idea/caches
+android/.idea/modules.xml
+android/.idea/runConfigurations.xml
+android/.idea/navEditor.xml
+# Android build artifacts
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Web (Next.js)
+web/.next/
+web/out/
+web/build/
+web/.vercel/
+web/*.tsbuildinfo
+web/next-env.d.ts
+web/.env*
+
+# Firebase Functions
+functions/lib/
+functions/lib-esm/
+functions/.firebase/
+functions/.env*
+
+# Firebase General
+.firebase/
+google-services.json
+GoogleService-Info.plist
+
+# Environment Variables (General)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
